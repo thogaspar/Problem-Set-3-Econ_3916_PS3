@@ -34,3 +34,8 @@ Recommendations
 Confirm the grain of a table before aggregating.
 Decide explicitly how to treat NULL values in filters.
 Do not control for variables that the programme or the outcome affects.
+
+Recommendations
+Confirm the grain of a table before aggregating.
+Decide explicitly how to treat NULL values in filters.
+Do not control for variables that the programme or the outcome affects.
