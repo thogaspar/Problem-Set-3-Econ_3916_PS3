@@ -1,5 +1,4 @@
-# Problem-Set-3-Econ_3916_PS3
-The Number Nobody Can Reproduce
+# The Number Nobody Can Reproduce
 
 ECON 3916 Applied Data Analytics, Problem Set 3
 
